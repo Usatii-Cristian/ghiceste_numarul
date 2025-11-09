@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url("https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+#div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    flex-direction: column;
+    gap: 50px;
+}
+#start{
+    font-size: 2rem;
+    padding: 1em 2em;
+    background-color: hsl(106, 97%, 45%);
+    border: 3px solid rgb(19, 75, 10);
+    color: white;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+    animation: btn 1s infinite linear;
+}
+@keyframes btn {
+    0%{
+        transform: translateY(0px);
+    }
+    70%{
+        transform: translateY(-20px);
+        box-shadow: 0 8px 20px hsl(106, 97%, 45%);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+#start:hover{
+    scale: 1.1;
+    background-color: hsl(106, 97%, 35%);
+    animation-play-state: paused;
+}
+#start:active{
+    scale: 0.7;
+    background-color: hsl(106, 97%, 25%);
+}
+#input{
+    background-color: hsla(106, 97%, 45%, 0.7);
+    width: 400px;
+    height: 70px;
+    display: none;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    font-size: 3rem;
+    border: 2px solid green;
+    color: white;
+}
+#input::placeholder{
+    color: hsl(0, 0%, 80%);
+}
+#button_ghiceste{
+    font-size: 2rem;
+    padding: 1em 2em;
+    background-color: hsl(106, 97%, 45%);
+    border: 3px solid rgb(19, 75, 10);
+    color: white;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    display: none;
+    transition: 0.3s;
+}
+#button_ghiceste:hover{
+    background-color: hsl(106, 97%, 35%);
+}
+#cerc{
+    color: white;
+    padding: 50px;
+    font-size: 3rem;
+    display: none;
+}
+#peul{
+    font-size: 3rem;
+    font-weight: bold;
+    color: white;
+}
+@media (max-width: 450px){
+    #input{
+        width: 300px;
+        height: 60px;
+    }
+    #button_ghiceste{
+        font-size: 1.5rem;
+    }
+}
